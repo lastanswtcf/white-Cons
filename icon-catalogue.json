@@ -1,0 +1,208 @@
+{
+  "categories": {
+    "Apple": [
+      {
+        "name": "Apple Camera",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/Apple%20Camera.png",
+        "format": "png"
+      },
+      {
+        "name": "Apple Developer",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/Apple%20Developer.png",
+        "format": "png"
+      },
+      {
+        "name": "Apple Files",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/Apple%20Files.png",
+        "format": "png"
+      },
+      {
+        "name": "Apple Games",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/Apple%20Games.png",
+        "format": "png"
+      },
+      {
+        "name": "Apple Messages",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/Apple%20Messages.png",
+        "format": "png"
+      },
+      {
+        "name": "Apple Music",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/Apple%20Music.png",
+        "format": "png"
+      },
+      {
+        "name": "Apple Notes",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/Apple%20Notes.png",
+        "format": "png"
+      },
+      {
+        "name": "Apple Photos",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/Apple%20Photos.png",
+        "format": "png"
+      },
+      {
+        "name": "Apple Safari",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/Apple%20Safari.png",
+        "format": "png"
+      },
+      {
+        "name": "Apple Siri",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/Apple%20Siri.png",
+        "format": "png"
+      },
+      {
+        "name": "Apple Weather",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/Apple%20Weather.png",
+        "format": "png"
+      }
+    ],
+    "Other Apps": [
+      {
+        "name": "Brave Browser",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/Brave%20Browser.png",
+        "format": "png"
+      },
+      {
+        "name": "ChatGPT",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/ChatGPT.png",
+        "format": "png"
+      },
+      {
+        "name": "Claude",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/Claude.png",
+        "format": "png"
+      },
+      {
+        "name": "Discord",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/Discord.png",
+        "format": "png"
+      },
+      {
+        "name": "DuckDuckGo",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/DuckDuckGo.png",
+        "format": "png"
+      },
+      {
+        "name": "Ente Photos",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/Ente%20Photos.png",
+        "format": "png"
+      },
+      {
+        "name": "Firefox",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/Firefox.png",
+        "format": "png"
+      },
+      {
+        "name": "Firefox Focus",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/Firefox%20Focus.png",
+        "format": "png"
+      },
+      {
+        "name": "Gemini",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/Gemini.png",
+        "format": "png"
+      },
+      {
+        "name": "Gmail",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/Gmail.png",
+        "format": "png"
+      },
+      {
+        "name": "Google",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/Google.png",
+        "format": "png"
+      },
+      {
+        "name": "Grok",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/Grok.png",
+        "format": "png"
+      },
+      {
+        "name": "Grok Bot",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/Grok%20Bot.png",
+        "format": "png"
+      },
+      {
+        "name": "Instagram",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/Instagram.png",
+        "format": "png"
+      },
+      {
+        "name": "Mega",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/Mega.png",
+        "format": "png"
+      },
+      {
+        "name": "Meta AI",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/Meta%20AI.png",
+        "format": "png"
+      },
+      {
+        "name": "Mullvad VPN",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/Mullvad%20VPN.png",
+        "format": "png"
+      },
+      {
+        "name": "Muse from Meta",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/Muse%20from%20Meta.png",
+        "format": "png"
+      },
+      {
+        "name": "Opera",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/Opera.png",
+        "format": "png"
+      },
+      {
+        "name": "Perplexity",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/Perplexity.png",
+        "format": "png"
+      },
+      {
+        "name": "Proton Mail",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/Proton%20Mail.png",
+        "format": "png"
+      },
+      {
+        "name": "Proton VPN",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/Proton%20VPN.png",
+        "format": "png"
+      },
+      {
+        "name": "Reddit",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/Reddit.png",
+        "format": "png"
+      },
+      {
+        "name": "Shazam",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/Shazam.png",
+        "format": "png"
+      },
+      {
+        "name": "Spotify",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/Spotify.png",
+        "format": "png"
+      },
+      {
+        "name": "X",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/X.png",
+        "format": "png"
+      },
+      {
+        "name": "YouTube",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/YouTube.png",
+        "format": "png"
+      },
+      {
+        "name": "YouTube Music",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/YouTube%20Music.png",
+        "format": "png"
+      },
+      {
+        "name": "Zoom",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/Zoom.png",
+        "format": "png"
+      }
+    ]
+  }
+}
