@@ -2,8 +2,23 @@
   "categories": {
     "Apple": [
       {
+        "name": "Apple Books",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/Apple%20Books.png",
+        "format": "png"
+      },
+      {
+        "name": "Apple Calculator",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/Apple%20Calculator.png",
+        "format": "png"
+      },
+      {
         "name": "Apple Camera",
         "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/Apple%20Camera.png",
+        "format": "png"
+      },
+      {
+        "name": "Apple Contacts",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/Apple%20Contacts.png",
         "format": "png"
       },
       {
@@ -12,13 +27,48 @@
         "format": "png"
       },
       {
+        "name": "Apple FaceTime",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/Apple%20FaceTime.png",
+        "format": "png"
+      },
+      {
         "name": "Apple Files",
         "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/Apple%20Files.png",
         "format": "png"
       },
       {
+        "name": "Apple Find My",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/Apple%20Find%20My.png",
+        "format": "png"
+      },
+      {
+        "name": "Apple Fitness",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/Apple%20Fitness.png",
+        "format": "png"
+      },
+      {
+        "name": "Apple Freeform",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/Apple%20Freeform.png",
+        "format": "png"
+      },
+      {
         "name": "Apple Games",
         "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/Apple%20Games.png",
+        "format": "png"
+      },
+      {
+        "name": "Apple Health",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/Apple%20Health.png",
+        "format": "png"
+      },
+      {
+        "name": "Apple Home",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/Apple%20Home.png",
+        "format": "png"
+      },
+      {
+        "name": "Apple Journal",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/Apple%20Journal.png",
         "format": "png"
       },
       {
@@ -37,8 +87,28 @@
         "format": "png"
       },
       {
+        "name": "Apple Passwords",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/Apple%20Passwords.png",
+        "format": "png"
+      },
+      {
+        "name": "Apple Phone",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/Apple%20Phone.png",
+        "format": "png"
+      },
+      {
         "name": "Apple Photos",
         "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/Apple%20Photos.png",
+        "format": "png"
+      },
+      {
+        "name": "Apple Podcasts",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/Apple%20Podcasts.png",
+        "format": "png"
+      },
+      {
+        "name": "Apple Reminders",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/Apple%20Reminders.png",
         "format": "png"
       },
       {
@@ -47,8 +117,38 @@
         "format": "png"
       },
       {
+        "name": "Apple Shortcuts",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/Apple%20Shortcuts.png",
+        "format": "png"
+      },
+      {
         "name": "Apple Siri",
         "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/Apple%20Siri.png",
+        "format": "png"
+      },
+      {
+        "name": "Apple Store",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/Apple%20Store.png",
+        "format": "png"
+      },
+      {
+        "name": "Apple Support",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/Apple%20Support.png",
+        "format": "png"
+      },
+      {
+        "name": "Apple Translate",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/Apple%20Translate.png",
+        "format": "png"
+      },
+      {
+        "name": "Apple TV",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/Apple%20TV.png",
+        "format": "png"
+      },
+      {
+        "name": "Apple Wallet",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/Apple%20Wallet.png",
         "format": "png"
       },
       {
@@ -181,6 +281,26 @@
       {
         "name": "Spotify",
         "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/Spotify.png",
+        "format": "png"
+      },
+      {
+        "name": "Telegram",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/Telegram.png",
+        "format": "png"
+      },
+      {
+        "name": "TikTok",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/TikTok.png",
+        "format": "png"
+      },
+      {
+        "name": "WhatsApp",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/WhatsApp.png",
+        "format": "png"
+      },
+      {
+        "name": "WhatsApp Business",
+        "rawUrl": "https://raw.githubusercontent.com/lastanswtcf/white-Cons/main/assets/WhatsApp%20Business.png",
         "format": "png"
       },
       {
